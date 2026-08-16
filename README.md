@@ -1,4 +1,4 @@
-ATM System in C
+**ATM System in C**
 
 A simple ATM simulation program written in C. This project was created to practice fundamental C programming concepts such as structures, arrays, functions, loops, conditionals, and user input.
 
